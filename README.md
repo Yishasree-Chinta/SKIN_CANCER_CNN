@@ -135,3 +135,15 @@ This project is an academic research prototype for educational purposes. It is n
 **Yishasree Chinta**
 
 GitHub: https://github.com/Yishasree-Chinta
+
+## Screenshots
+
+### Home Page
+<img width="1869" height="910" alt="image" src="https://github.com/user-attachments/assets/480b8cc4-1125-4f95-bc63-5f1b27d01399" />
+
+
+### AI Prediction
+<img width="1737" height="919" alt="image" src="https://github.com/user-attachments/assets/f09b31ac-6f87-4f6f-baed-23f899fec3bd" />
+
+### Grad-CAM Visualization
+<img width="1855" height="931" alt="image" src="https://github.com/user-attachments/assets/6895a4b4-399f-41c8-9007-88784fc45bc5" />
