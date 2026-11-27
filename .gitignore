@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+backend/uploads/
+*.db
+.DS_Store
+Models/resnet50_best.keras
