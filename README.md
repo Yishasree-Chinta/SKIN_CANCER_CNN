@@ -161,6 +161,6 @@ GitHub: https://github.com/Yishasree-Chinta
 
 ## Model Training Notebook
 
-The complete model training, experimentation, and evaluation notebook is available here:
+The complete Google Colab notebook includes dataset preparation, training, experimentation, and evaluation of six deep learning models.
 
-[View Skin Cancer Classification Notebook](notebooks/Skin_Cancer_Classification_(1).ipynb
+[View Skin Cancer Classification Notebook](notebooks/Skin_Cancer_Classification_%281%29.ipynb)
