@@ -163,4 +163,4 @@ GitHub: https://github.com/Yishasree-Chinta
 
 The complete model training, experimentation, and evaluation notebook is available here:
 
-[View Skin Cancer Classification Notebook](notebooks/Skin_Cancer_Classification_Cleaned.ipynb)
+[View Skin Cancer Classification Notebook](notebooks/Skin_Cancer_Classification_(1).ipynb
