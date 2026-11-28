@@ -147,3 +147,14 @@ GitHub: https://github.com/Yishasree-Chinta
 
 ### Grad-CAM Visualization
 <img width="1855" height="931" alt="image" src="https://github.com/user-attachments/assets/6895a4b4-399f-41c8-9007-88784fc45bc5" />
+
+## Model Performance Comparison
+
+### Test Accuracy
+![Test Accuracy](results/test_accuracy_comparison.png)
+
+### Balanced Accuracy
+![Balanced Accuracy](results/balanced_accuracy_comparison.png)
+
+### Macro F1 Score
+![Macro F1](results/macro_f1_comparison.png)
