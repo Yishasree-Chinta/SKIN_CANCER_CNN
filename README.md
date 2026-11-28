@@ -158,3 +158,9 @@ GitHub: https://github.com/Yishasree-Chinta
 
 ### Macro F1 Score
 ![Macro F1](results/macro_f1_comparison.png)
+
+## Model Training Notebook
+
+The complete model training, experimentation, and evaluation notebook is available here:
+
+[View Skin Cancer Classification Notebook](notebooks/Skin_Cancer_Classification_Cleaned.ipynb)
